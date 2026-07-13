@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wicked Movie Fan Website</title>
+
+
+<style>
+
+body{
+    font-family:Arial, sans-serif;
+    margin:0;
+    background:#fdf1f8;
+    scroll-behavior:smooth;
+}
+
+
+/* HEADER */
+
+header{
+    background:linear-gradient(to right,#ff69b4,#2e8b57);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+
+header h1{
+    font-size:40px;
+    animation:glow 2s infinite alternate;
+}
+
+
+@keyframes glow{
+
+from{
+    text-shadow:0 0 5px white;
+}
+
+to{
+    text-shadow:0 0 20px pink;
+}
+
+}
+
+
+
+/* NAVIGATION */
+
+nav{
+
+background:#2e8b57;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+
+}
+
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+font-size:18px;
+
+}
+
+
+nav a:hover{
+
+color:#ff69b4;
+
+}
+
+
+
+/* BANNER */
+
+.banner{
+
+width:100%;
+height:400px;
+object-fit:cover;
+
+}
+
+
+
+/* SECTIONS */
+
+section{
+
+width:80%;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+
+animation:fade 1s ease;
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+section h2{
+
+color:#2e8b57;
+font-size:32px;
+
+}
+
+
+
+section p{
+
+font-size:18px;
+line-height:1.8;
+
+}
+
+
+
+img{
+
+border-radius:15px;
+
+}
+
+
+
+/* CHARACTERS */
+
+
+.characters-container{
+
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+
+}
+
+
+.character{
+
+width:350px;
+background:#fdf1f8;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+
+}
+
+
+
+.character:hover{
+
+transform:translateY(-10px);
+box-shadow:0 10px 25px #2e8b57;
+
+}
+
+
+.character img{
+
+width:100%;
+height:300px;
+object-fit:cover;
+
+}
+
+
+
+/* GALLERY */
+
+
+.gallery-container{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+
+.gallery-container img{
+
+width:300px;
+height:200px;
+object-fit:cover;
+transition:0.3s;
+
+}
+
+
+.gallery-container img:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#ff69b4;
+color:white;
+padding:15px;
+text-align:center;
+
+}
+
+
+
+/* TOP BUTTON */
+
+
+.top-button{
+
+position:fixed;
+right:20px;
+bottom:20px;
+background:#2e8b57;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:20px;
+
+}
+
+
+.top-button:hover{
+
+background:#ff69b4;
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:700px){
+
+
+nav a{
+
+display:block;
+margin:10px;
+
+}
+
+
+.banner{
+
+height:250px;
+
+}
+
+
+section{
+
+width:90%;
+
+}
+
+
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<header id="home">
+
+<h1>Welcome to the Wicked Movie Website</h1>
+
+<p>A magical journey into the world of Oz</p>
+
+</header>
+
+
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About Wicked</a>
+<a href="#characters">Characters</a>
+<a href="#cast">Cast</a>
+<a href="#gallery">Gallery</a>
+
+</nav>
+
+
+
+<img class="banner"
+src="https://images.hdqwalls.com/download/elphaba-and-glinda-in-wicked-movie-ea-1600x900.jpg"
+alt="Wicked movie banner">
+
+
+
+
+
+<section>
+
+<h2>About This Website</h2>
+
+<p>
+Welcome to our Wicked movie fan website. This website is created for fans who want to explore the magical world of Oz and learn more about the story, characters, and cast of Wicked.
+</p>
+
+<p>
+Wicked is a fantasy musical that tells the story of Elphaba and Glinda before the events of The Wizard of Oz. It explores friendship, courage, acceptance, and discovering your true self.
+</p>
+
+</section>
+
+
+
+
+
+<section id="about">
+
+<h2>About Wicked</h2>
+
+<p>
+Wicked tells the hidden story of the witches of Oz. The story follows Elphaba, a talented witch who is misunderstood by others, and Glinda, a popular witch who learns the importance of kindness and friendship.
+</p>
+
+<p>
+Although they are very different, their friendship changes both of their lives. The story teaches valuable lessons about acceptance, standing up for what is right, and not judging people based on appearances.
+</p>
+
+</section>
+
+
+
+
+
+<section id="characters">
+
+<h2>Main Characters</h2>
+
+
+<div class="characters-container">
+
+
+<div class="character">
+
+<img src="https://images.thedirect.com/media/photos/wicksl.jpg"
+alt="Elphaba">
+
+
+<h3>Elphaba</h3>
+
+
+<p>
+Elphaba is a powerful witch known for her intelligence, bravery, and determination. She faces unfair treatment but continues to fight for justice and truth.
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="character">
+
+
+<img src="https://www.mandatory.com/wp-content/uploads/sites/10/2025/11/Wicked-For-Good-Glinda-Ariana.jpg?resize=101"
+alt="Glinda">
+
+
+<h3>Glinda</h3>
+
+
+<p>
+Glinda is a cheerful and admired witch who learns that true goodness comes from kindness, compassion, and helping others.
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="cast">
+
+<h2>Movie Cast</h2>
+
+
+<div class="characters-container">
+
+
+<div class="character">
+
+<h3>Cynthia Erivo</h3>
+
+<p>
+Cynthia Erivo plays Elphaba and brings strength, emotion, and powerful musical talent to the character.
+</p>
+
+</div>
+
+
+<div class="character">
+
+<h3>Ariana Grande</h3>
+
+<p>
+Ariana Grande plays Glinda and brings charm, humor, and incredible singing ability to the role.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="gallery">
+
+<h2>Wicked Gallery</h2>
+
+
+<div class="gallery-container">
+
+
+<img src="https://images.hdqwalls.com/download/elphaba-and-glinda-in-wicked-movie-ea-1600x900.jpg"
+alt="Wicked scene">
+
+
+<img src="https://images.thedirect.com/media/photos/wicksl.jpg"
+alt="Elphaba">
+
+
+<img src="https://www.mandatory.com/wp-content/uploads/sites/10/2025/11/Wicked-For-Good-Glinda-Ariana.jpg?resize=101"
+alt="Glinda">
+
+
+</div>
+
+
+<p>
+The Wicked movie features beautiful costumes, magical locations, and amazing visual effects that create an unforgettable fantasy experience.
+</p>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+© 2026 Wicked Movie Fan Website
+
+</footer>
+
+
+
+<a href="#home" class="top-button">↑</a>
+
+
+</body>
+
+</html>
